@@ -1,0 +1,3 @@
+/usr/local/share/map-space/auto-map-polit/auto-map-polit-backend/src/test/java/com/quantum/gis/controller/AuthControllerTest.java
+/usr/local/share/map-space/auto-map-polit/auto-map-polit-backend/src/test/java/com/quantum/gis/controller/UserRoleControllerTest.java
+/usr/local/share/map-space/auto-map-polit/auto-map-polit-backend/src/test/java/com/quantum/gis/service/UserRoleAssignmentServiceTest.java
